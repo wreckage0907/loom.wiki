@@ -11,6 +11,6 @@ Start with the [README](https://github.com/wreckage0907/loom/blob/main/README.md
 | [Rules and the gate](Rules-and-the-gate) | YAML Do/Don't rules, enforce kinds and what loom check checks |
 | [Agent contract](Agent-contract) | Exit codes and the JSON error envelope |
 | [Skills](Skills) | The agent skill that ships with loom |
-| [Development](Development) | Building, testing and the verification layers |
+| [Development](Development) | Building, the verification layers, the test map and CI |
 
 Release notes are in the [changelog](https://github.com/wreckage0907/loom/blob/main/CHANGELOG.md).
