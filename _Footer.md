@@ -1,1 +1,1 @@
-<sub>Generated from [`docs/`](https://github.com/wreckage0907/loom/tree/main/docs) at [`3d58e14`](https://github.com/wreckage0907/loom/commit/3d58e1496b17f8afccf6e8ee66d0a7cb5b849be8). Edit it there through a pull request: changes made in the wiki are overwritten.</sub>
+<sub>Generated from [`docs/`](https://github.com/wreckage0907/loom/tree/main/docs) at [`ebb42f2`](https://github.com/wreckage0907/loom/commit/ebb42f24f0bd0155c3c265723c27ecb759b5aee8). Edit it there through a pull request: changes made in the wiki are overwritten.</sub>
